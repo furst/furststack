@@ -5,9 +5,10 @@ Inspired by [tstack](https://github.com/t3dotgg/tstack).
 
 ## Skills
 
-| Skill                 | Say         | What it does                                                                                  |
-| --------------------- | ----------- | --------------------------------------------------------------------------------------------- |
-| `leaving-pr-comments` | (automatic) | Marks every comment an agent posts on your behalf as AI-written, and keeps it in plain prose. |
+| Skill                 | Say         | What it does                                                                                              |
+| --------------------- | ----------- | --------------------------------------------------------------------------------------------------------- |
+| `leaving-pr-comments` | (automatic) | Marks every comment an agent posts on your behalf as AI-written, and keeps it in plain prose.             |
+| `ship`                | "ship it"   | For projects without PRs: reviews the branch in a fresh subagent, fixes the findings, merges and deploys. |
 
 ## Install
 
@@ -25,7 +26,8 @@ ln -s "$PWD/furststack/skills/leaving-pr-comments" ~/.claude/skills/leaving-pr-c
 
 ## Requirements
 
-- An authenticated [GitHub CLI](https://cli.github.com) (`gh`).
+- An authenticated [GitHub CLI](https://cli.github.com) (`gh`), for
+  `leaving-pr-comments`.
 
 ## Make them yours
 
