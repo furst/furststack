@@ -5,10 +5,11 @@ Inspired by [tstack](https://github.com/t3dotgg/tstack).
 
 ## Skills
 
-| Skill                 | Say         | What it does                                                                                              |
-| --------------------- | ----------- | --------------------------------------------------------------------------------------------------------- |
-| `leaving-pr-comments` | (automatic) | Marks every comment an agent posts on your behalf as AI-written, and keeps it in plain prose.             |
-| `ship`                | "ship it"   | For projects without PRs: reviews the branch in a fresh subagent, fixes the findings, merges and deploys. |
+| Skill                 | Say         | What it does                                                                                                           |
+| --------------------- | ----------- | ---------------------------------------------------------------------------------------------------------------------- |
+| `council`             | "council"   | Has strong models from other providers review what you're working on, scores it when asked, and can fix and re-review. |
+| `leaving-pr-comments` | (automatic) | Marks every comment an agent posts on your behalf as AI-written, and keeps it in plain prose.                          |
+| `ship`                | "ship it"   | For projects without PRs: reviews the branch in a fresh subagent, fixes the findings, merges and deploys.              |
 
 ## Install
 
@@ -28,6 +29,8 @@ ln -s "$PWD/furststack/skills/leaving-pr-comments" ~/.claude/skills/leaving-pr-c
 
 - An authenticated [GitHub CLI](https://cli.github.com) (`gh`), for
   `leaving-pr-comments`.
+- Models from at least two providers, for `council`. T3 Code reaches them
+  directly; elsewhere the other providers' CLIs need to be installed.
 
 ## Make them yours
 
