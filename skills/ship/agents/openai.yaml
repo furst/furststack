@@ -1,4 +1,4 @@
 interface:
   display_name: "Ship"
   short_description: "Review, fix, merge to main, push and deploy without a PR"
-  default_prompt: "Use $ship to review, fix, merge and deploy this branch."
+  default_prompt: "Use $ship to review, fix, merge, push and deploy this branch."
