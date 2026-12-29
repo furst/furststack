@@ -1,4 +1,4 @@
 interface:
   display_name: "Council"
-  short_description: "Have models from different providers judge your work, plan, or decision"
+  short_description: "Have different models judge your work, or try something and vote"
   default_prompt: "Use $council to review what I'm working on."
