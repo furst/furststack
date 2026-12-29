@@ -13,9 +13,9 @@ yourself.
 
 Use one strong model from each of two or three different providers, at high
 reasoning effort. If the user names the members, use those. Otherwise pick
-each provider's latest flagship, preferring Gemini Neon among the Gemini
-models. If you cannot reach two providers, or a named member is unavailable,
-say so and stop instead of substituting.
+each provider's latest flagship, preferring Claude Opus among the Claude models
+and Gemini Neon among the Gemini models. If you cannot reach two providers, or
+a named member is unavailable, say so and stop instead of substituting.
 
 In T3 Code, resolve the models with `orchestrator_capabilities`, then start
 one `delegate_task` per member in parallel, in the shared checkout so members
