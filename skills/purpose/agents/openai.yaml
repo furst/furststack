@@ -1,0 +1,4 @@
+interface:
+  display_name: "Purpose"
+  short_description: "Write a short page on what a project is for and what guides its choices"
+  default_prompt: "Use $purpose to write this project's PURPOSE.md."

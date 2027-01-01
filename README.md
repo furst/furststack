@@ -9,6 +9,7 @@ Inspired by [tstack](https://github.com/t3dotgg/tstack).
 | --------------------- | ----------- | ---------------------------------------------------------------------------------------------------------------------- |
 | `council`             | "council"   | Has strong models from different providers judge what you ask and can fix it, or has each make a version and vote.     |
 | `leaving-pr-comments` | (automatic) | Marks every comment an agent posts on your behalf as AI-written, and keeps it in plain prose.                          |
+| `purpose`             | "purpose"   | Writes a short page on what a project is for and what matters most, for agents to judge ideas and designs by.          |
 | `ship`                | "ship it"   | For projects without PRs: reviews the branch in a fresh subagent, fixes the findings, merges and deploys.              |
 
 ## Install
