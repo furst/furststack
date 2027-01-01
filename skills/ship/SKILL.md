@@ -43,16 +43,23 @@ For each round:
 2. If it reports no problems, the rounds are done.
 3. Start a second fresh subagent to fix. Give it the findings word for word.
    It fixes what is real, skips what is wrong or not worth it and says why,
-   runs the project's checks, and commits. If it changed nothing, the rounds
-   are done.
+   runs the project's checks, and commits. If a fix changes something the user
+   sees or does, it also tries that in the running app. If it changed nothing,
+   the rounds are done.
 
 Use new subagents every round.
 
-## 3. Merge and push
+## 3. Test, merge and push
 
-If main has moved since step 1, bring it into the branch again. Run the
-project's checks: tests, lint, typecheck, build, whatever it has. Then
-fast-forward main to the branch and push it.
+If main has moved since step 1, bring it into the branch again.
+
+Then run every test and check the project has, here, on the commit that will
+ship: unit, integration and browser or other end-to-end tests, lint,
+typecheck, build. Look in its instructions, scripts and CI config so you don't
+miss a suite, and don't leave one out because the change looks unrelated.
+There is no PR to run them, so this is the last stop before main.
+
+When they pass, fast-forward main to the branch and push it.
 
 Before deploying, confirm that main, both locally and on the remote, is at
 the commit you tested. Leave the branch and its worktree in place.
@@ -75,7 +82,7 @@ If you can't find how the project deploys, say so. Don't invent a deploy.
 - You can't tell whether an uncommitted file belongs to the change.
 - You can't start a fresh subagent for the review.
 - The fixer reports a real problem it could not fix.
-- Checks fail and the fix isn't obvious.
+- Checks fail and the fix isn't obvious, or a test suite can't be run.
 - A merge conflict you can't resolve with confidence.
 - Uncommitted changes on main are in the way. Don't stash or discard them.
 - The push is rejected, or main isn't at the tested commit afterwards. Never
@@ -90,5 +97,6 @@ Say what is done and what isn't, and leave the rest as it is.
 ## Report
 
 Keep it short: what the review found, what was fixed and what was skipped,
-whether the last fixes were reviewed again, any files left out of the commit,
-the commit now on main, and the deploy result.
+whether the last fixes were reviewed again, which test suites ran and any test
+that only passed on a rerun, any files left out of the commit, the commit now
+on main, and the deploy result.
