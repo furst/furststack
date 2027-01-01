@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research"
+  short_description: "Find out what is worth building in your app, if anything"
+  default_prompt: "Use $research to find out whether this idea is worth building."
